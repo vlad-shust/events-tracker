@@ -1,0 +1,19 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./server"
+    },
+    {
+      "path": "./tracker-client"
+    }
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "strict": true,
+    "paths": {
+      "@shared/*": ["./shared/*"],
+      "@public/*": ["./public/*"]
+    }
+  }
+}
